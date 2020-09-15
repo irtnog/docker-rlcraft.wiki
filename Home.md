@@ -28,4 +28,8 @@ To start the server:
 docker start rlcraft
 ```
 
-Change the [restart policy](https://docs.docker.com/config/containers/start-containers-automatically/) as needed.
+Change the [restart policy](https://docs.docker.com/config/containers/start-containers-automatically/) if needed:
+
+```sh
+docker update --restart=always rlcraft
+```
