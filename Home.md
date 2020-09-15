@@ -3,7 +3,7 @@ Welcome to the docker-rlcraft wiki!
 To build the image:
 
 ```sh
-docker build -t irtnog/docker-rlcraft:2.8.2-0
+docker build -t irtnog/docker-rlcraft:2.8.2-3 .
 ```
 
 To start the server for the first time in the background:
