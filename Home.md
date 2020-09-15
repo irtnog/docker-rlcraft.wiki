@@ -9,7 +9,7 @@ docker build -t irtnog/docker-rlcraft:2.8.2-0
 To start the server for the first time in the background:
 
 ```sh
-docker volume craft rlcraft-data-vol
+docker volume create rlcraft-data-vol
 docker run -d -p 25565:25565 -e EULA=TRUE --name rlcraft \
     --mount source=rlcraft-data-vol,target=/server \
     irtnog/docker-rlcraft:2.8.2-0
