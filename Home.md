@@ -11,7 +11,7 @@ To start the server for the first time in the background:
 ```sh
 docker volume create rlcraft-data-vol
 docker run -d -p 25565:25565 -e EULA=TRUE --name rlcraft \
-    --mount source=rlcraft-data-vol,target=/server \
+    --mount source=rlcraft-data-vol,target=/server/world \
     irtnog/docker-rlcraft:2.8.2-0
 ```
 
