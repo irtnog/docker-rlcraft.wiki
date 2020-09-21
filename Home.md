@@ -3,8 +3,8 @@ Welcome to the docker-rlcraft wiki!
 To build the image:
 
 ```sh
-docker build -t irtnog/docker-rlcraft:2.8.2-7 \
-    https://github.com/irtnog/docker-rlcraft.git#v2.8.2-7
+docker build -t irtnog/docker-rlcraft:2.8.2 \
+    https://github.com/irtnog/docker-rlcraft.git
 ```
 
 To start the server for the first time in the background:
@@ -13,7 +13,7 @@ To start the server for the first time in the background:
 docker volume create rlcraft-data-vol
 docker run -d -p 25565:25565 -e EULA=TRUE --name rlcraft \
     --mount source=rlcraft-data-vol,target=/server/world \
-    irtnog/docker-rlcraft:2.8.2-7
+    irtnog/docker-rlcraft:2.8.2
 ```
 
 To stop the server:
